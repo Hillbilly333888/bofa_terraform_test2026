@@ -1,6 +1,6 @@
 os_image         = "ami-07c7e8b60dec8165c"
 vm_key_name      = "ashu-datadog"
-vm_name          = "DH-DAY2VM"
+vm_name          = "DH-DAY3VM"
 vm_size          = "t2.medium"
 vpc_info         = "vpc-0fc2423d09f6affec"
 vpc_subnet_range = "172.31.48.240/28"
